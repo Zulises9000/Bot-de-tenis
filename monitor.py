@@ -19,6 +19,7 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "9103162398"
 PARES_INICIALES = [
     {"sku": "IW9834", "nombre": "yachty", "filtro": ["force", "af1"]},
     {"sku": "IO8766", "nombre": "nigo", "filtro": ["force", "af1"]},
+    { "sku": "IU0734-001", "nombre": "Anthracite and Aurora Green", "filtro": [] },
 ]
 
 # Si alguna tienda maneja solo MX, agrega: "mx": {"7", "7.5", "8"}
