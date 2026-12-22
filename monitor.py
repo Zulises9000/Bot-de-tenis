@@ -124,9 +124,10 @@ def main():
         estado = {}
     en_github = os.getenv("GITHUB_ACTIONS") == "true"
     if not en_github or os.getenv("EVENTO") == "workflow_dispatch":
-        avisar("Monitor activo")
+        avisar("A la orden pal desorden moreno")
     while True:
         ciclo(estado)
+        avisar("Qpd carnal, relaja la raja que sigo viendo si hay gama o no pa 👟👀")
         with open("estado.json", "w") as f:
             json.dump(estado, f)
         if en_github:
