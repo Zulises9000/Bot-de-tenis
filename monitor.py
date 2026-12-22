@@ -4,8 +4,8 @@ import json, os, re, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 # ---------- Configura aquí ----------
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN") or ""   # casa: pega tu token; GitHub: déjalo vacío
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID") or "9103162398"
+TELEGRAM_TOKEN = (os.getenv("TELEGRAM_TOKEN") or "").strip()
+TELEGRAM_CHAT_ID = (os.getenv("TELEGRAM_CHAT_ID") or "9103162398").strip()
 PARES = [("IW9834", "yachty"), ("IO8766", "nigo")]   # (código, palabra clave)
 TALLAS = {"us": {"9", "9.5", "10"}, "cm": {"27", "27.5", "28"}}
 MINUTOS = 5
