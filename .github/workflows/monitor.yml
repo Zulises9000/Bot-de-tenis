@@ -1,21 +1,50 @@
-name: Monitor de tenis
+name: Monitor de stock
+
 on:
   schedule:
-    - cron: "17 * * * *"
+    # Cada 30 min (ideal para repo privado).
+    # Alternativa más frecuente en horario activo (9:07-22:52 CST):
+    # - cron: "7,22,37,52 15-23,0-4 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
-concurrency: monitor
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor-stock
+  cancel-in-progress: false
+
 jobs:
   revisar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/cache@v4
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
         with:
-          path: estado.json
-          key: estado-${{ github.run_id }}
-          restore-keys: estado-
-      - run: python3 monitor.py
+          python-version: "3.12"
+
+      - name: Ejecutar monitor
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_ACTIONS: "true"
           EVENTO: ${{ github.event_name }}
+        run: python monitor.py
+
+      - name: Guardar estado.json si cambió
+        if: always()
+        run: |
+          if [ -f estado.json ]; then
+            git add estado.json
+            if ! git diff --cached --quiet; then
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git commit -m "Actualiza estado.json [skip ci]"
+              git pull --rebase origin "${{ github.ref_name }}"
+              git push
+            fi
+          fi
