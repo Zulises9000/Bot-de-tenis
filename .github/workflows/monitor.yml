@@ -1,7 +1,7 @@
 name: Monitor de tenis
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 concurrency: monitor
 jobs:
