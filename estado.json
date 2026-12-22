@@ -1,0 +1,107 @@
+{
+  "pares": [
+    {
+      "sku": "IW9834",
+      "nombre": "yachty",
+      "filtro": [
+        "force",
+        "af1"
+      ]
+    },
+    {
+      "sku": "IO8766",
+      "nombre": "nigo",
+      "filtro": [
+        "force",
+        "af1"
+      ]
+    }
+  ],
+  "stock": {
+    "https://99store.mx": {
+      "https://99store.mx/products/io8766-800-ho26": [
+        "27.5 cm / 9.5 us",
+        "28 cm / 10 us"
+      ]
+    },
+    "https://lustmexico.com": {
+      "https://lustmexico.com/products/air-force-1-01-jh-brtsnr-metallic-gold": [
+        "10US-8MX"
+      ]
+    },
+    "https://www.headquarterstore.com": {
+      "https://www.headquarterstore.com/products/nike-air-force-1-01-x-nigo-x-j-hope-io8766-800": []
+    },
+    "https://barriowarrior.com": {
+      "https://barriowarrior.com/products/nike-air-force-one-x-nigo-x-j-hope": [
+        "10 US/ 28 CM",
+        "9 US/ 27 CM",
+        "9.5 US/ 27.5 CM"
+      ],
+      "https://barriowarrior.com/products/nike-air-force-one-mid-x-lil-yachty": [
+        "10 US/ 28 CM"
+      ]
+    },
+    "https://soul.com.mx/nuevo.html": {},
+    "https://soul.com.mx/calzado.html": {}
+  },
+  "descartados": {
+    "https://99store.mx/products/cg6632-falcon": 1797959239.3399043,
+    "https://99store.mx/products/hq6020-301": 1797959239.3399055,
+    "https://99store.mx/products/fv4317-200-ho24": 1797959239.339906,
+    "https://99store.mx/products/gy0065-cos-fomquake": 1797959239.339906,
+    "https://99store.mx/products/io1753-001-fa26": 1797959239.3399065,
+    "https://99store.mx/products/id4278": 1797959239.339907,
+    "https://99store.mx/products/fz1300-100-ho24": 1797959239.3399072,
+    "https://99store.mx/products/ir6946-323-su26": 1797959239.3399074,
+    "https://99store.mx/products/im7147-001-ho25": 1797959239.3399074,
+    "https://99store.mx/products/hp6487-adifom-sltn": 1797959239.3399076,
+    "https://99store.mx/products/hm8497-010-ho24": 1797959239.339908,
+    "https://99store.mx/products/fq9079-700-ho24": 1797959239.3399081,
+    "https://99store.mx/products/dv0829-101-sp24": 1797959239.3399084,
+    "https://99store.mx/products/io8747-010-fa26": 1797959239.3399086,
+    "https://99store.mx/products/hq6020-500": 1797959239.3399086,
+    "https://99store.mx/products/hm5762-325-fa25": 1797959239.339909,
+    "https://99store.mx/products/if5173-ho24": 1797959239.339909,
+    "https://99store.mx/products/hj4687-002": 1797959239.3399093,
+    "https://lustmexico.com/products/nike-blazy-black-black-blk": 1797959239.3399382,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-black-medium-fuchsia-gridiron": 1797959239.3399384,
+    "https://lustmexico.com/products/nike-gato-black-and-white-hq6019-001": 1797959239.3399386,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-black-neon-yellow-lt-graphite-anthracite": 1797959239.3399389,
+    "https://lustmexico.com/products/chavarria-jabbar-lo-cblack-cblack-goldmt": 1797959239.33994,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1797959239.33994,
+    "https://lustmexico.com/products/badbo-1-0-ntnavy-nindig-cbrown": 1797959239.3399403,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-r9-m-silv-vrsmze": 1797959239.3399405,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-black-white-university-red-dk-smoke-grey": 1797959239.3399408,
+    "https://lustmexico.com/products/air-more-uptempo-96-black-white-multi-color-cobalt-bliss-racer-blue": 1797959239.3399408,
+    "https://www.headquarterstore.com/products/adidas-albrecht-ii-spzl-kk0724": 1797959239.3399491,
+    "https://www.headquarterstore.com/products/adidas-graphic-tee-spzl-kv4415": 1797959239.3399491,
+    "https://www.headquarterstore.com/products/adidas-boston-ii-outdoor-spzl-kk0723": 1797959239.3399494,
+    "https://www.headquarterstore.com/products/adidas-baxenden-spzl-hood-jacket-ku7673": 1797959239.3399498,
+    "https://www.headquarterstore.com/products/nike-goalkepper-shirt-nigeria-io0782-010": 1797959239.33995,
+    "https://www.headquarterstore.com/products/adidas-handball-spezial-kk4860": 1797959239.3399503,
+    "https://www.headquarterstore.com/products/adidas-cardington-spzl-vest-ku7674": 1797959239.3399503,
+    "https://www.headquarterstore.com/products/adidas-springvale-parka-spzl-ku7665": 1797959239.3399506,
+    "https://www.headquarterstore.com/products/adidas-eccleshill-spzl-half-zip-smock-jacket-kw7649": 1797959239.3399508,
+    "https://barriowarrior.com/products/air-jordan-3-fireside-w": 1797959239.4744134,
+    "https://barriowarrior.com/products/nike-tee-white-v-day": 1797959239.4744139,
+    "https://barriowarrior.com/products/nike-dunk-low-triple-black-suede": 1797959239.474414,
+    "https://barriowarrior.com/products/nike-sb-blazer-mid-black": 1797959239.4744143,
+    "https://barriowarrior.com/products/nike-tech-x-lil-yachty-hoodie-zip": 1797959239.4744146,
+    "https://barriowarrior.com/products/nike-tee-dunk-car-black": 1797959239.4744148,
+    "https://barriowarrior.com/products/air-jordan-1-low-og-dia-de-muertos": 1797959239.4744165,
+    "https://barriowarrior.com/products/nike-dunk-low-dusty-cactus": 1797959239.4744165,
+    "https://barriowarrior.com/products/nike-tee-dog-wolf-black": 1797959239.4744167,
+    "https://barriowarrior.com/products/air-bakin-triple-black": 1797959239.4744172,
+    "https://barriowarrior.com/products/air-jordan-10-sacramento": 1797959239.4744174,
+    "https://barriowarrior.com/products/jordan-air-ship-realtree-camo": 1797959239.4744174,
+    "https://barriowarrior.com/products/air-jordan-4-bred": 1797959239.4744177,
+    "https://barriowarrior.com/products/nike-x-lego-tee-black-kids": 1797959239.4744177,
+    "https://barriowarrior.com/products/air-jordan-4-bred-gs": 1797959239.474418,
+    "https://barriowarrior.com/products/jordan-jacket-realtree-grey-citron": 1797959239.4744184,
+    "https://barriowarrior.com/products/nike-tech-x-lil-yachty-short": 1797959239.4744184
+  },
+  "pausas": {},
+  "telegram_offset": 227019925,
+  "esperando_par": false
+}
