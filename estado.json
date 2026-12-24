@@ -43,8 +43,6 @@
     "https://soul.com.mx/calzado.html": {}
   },
   "descartados": {
-    "https://lustmexico.com/products/m-nrg-nocta-shroud-cut-trk-jkt-black-refblack": 1798043383.0562484,
-    "https://barriowarrior.com/products/nike-x-nocta-woven-track-jacket-black": 1798043383.1852217,
     "https://99store.mx/products/hp6487-adifom-sltn": 1798061423.3850589,
     "https://99store.mx/products/hq6020-301": 1798061423.38506,
     "https://99store.mx/products/hq6020-500": 1798061423.3850605,
@@ -95,7 +93,12 @@
     "https://barriowarrior.com/products/air-jordan-4-pink-hunder-w": 1798061423.8401704,
     "https://barriowarrior.com/products/nike-sb-blazer-mid-black": 1798061423.8401709,
     "https://99store.mx/products/hq4307-401ho26": 1798076918.8793619,
-    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798076918.9387372
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798076918.9387372,
+    "https://99store.mx/products/hf5441-101-sp25": 1798147619.0259733,
+    "https://lustmexico.com/products/m-nrg-nocta-shroud-cut-trk-jkt-black-refblack": 1798147619.0706263,
+    "https://www.headquarterstore.com/products/adidas-fleetwith-spzl-gloves-kv1842": 1798147619.0706496,
+    "https://barriowarrior.com/products/nike-x-nocta-woven-track-jacket-black": 1798147619.9097297,
+    "https://barriowarrior.com/products/nike-dunk-low-dusty-cactus": 1798147619.909731
   },
   "pausas": {},
   "telegram_offset": 227019928,
