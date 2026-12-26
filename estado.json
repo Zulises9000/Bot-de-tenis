@@ -43,8 +43,6 @@
     "https://soul.com.mx/calzado.html": {}
   },
   "descartados": {
-    "https://lustmexico.com/products/air-more-uptempo-96-black-white-multi-color-cobalt-bliss-racer-blue": 1798188816.979762,
-    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798188816.9797633,
     "https://barriowarrior.com/products/jordan-x-nbhd-black-cat-tee-long-black": 1798216084.554795,
     "https://barriowarrior.com/products/nike-x-lego-tee-black-kids": 1798216084.5547974,
     "https://99store.mx/products/hq3552-799-ho24": 1798234319.6010568,
@@ -92,7 +90,12 @@
     "https://barriowarrior.com/products/nike-air-max-plus-hyper-pink-black": 1798273868.0465512,
     "https://barriowarrior.com/products/air-bakin-triple-black": 1798273868.0465515,
     "https://barriowarrior.com/products/nike-tech-x-lil-yachty-short": 1798273868.0465522,
-    "https://barriowarrior.com/products/air-jordan-4-bred-gs": 1798273868.0465524
+    "https://barriowarrior.com/products/air-jordan-4-bred-gs": 1798273868.0465524,
+    "https://99store.mx/products/gy0065-cos-fomquake": 1798297991.0444329,
+    "https://99store.mx/products/fz4630-100-sp24": 1798297991.044435,
+    "https://lustmexico.com/products/air-more-uptempo-96-black-white-multi-color-cobalt-bliss-racer-blue": 1798297991.5299547,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798297991.5299556,
+    "https://barriowarrior.com/products/nike-air-max-90-hypervenom": 1798297991.5299976
   },
   "pausas": {},
   "telegram_offset": 227019928,
