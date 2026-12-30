@@ -43,9 +43,6 @@
     "https://soul.com.mx/calzado.html": {}
   },
   "descartados": {
-    "https://99store.mx/products/dv2440-002-fa24": 1798569877.133069,
-    "https://www.headquarterstore.com/products/adidas-handball-spezial-kk4860": 1798569877.1331463,
-    "https://barriowarrior.com/products/nike-tee-dog-wolf-white": 1798569877.1331568,
     "https://99store.mx/products/hm8497-010-ho24": 1798590348.1055586,
     "https://99store.mx/products/hp6487-adifom-sltn": 1798590348.1055624,
     "https://99store.mx/products/hq6020-500": 1798590348.1055636,
@@ -95,7 +92,12 @@
     "https://barriowarrior.com/products/jordan-air-ship-realtree-camo": 1798644975.4328008,
     "https://barriowarrior.com/products/air-jordan-4-bred-gs": 1798644975.432801,
     "https://barriowarrior.com/products/air-jordan-4-toro-bravo-nb": 1798644975.4328012,
-    "https://barriowarrior.com/products/jordan-x-nbhd-black-cat-tee-long-black": 1798644975.4328015
+    "https://barriowarrior.com/products/jordan-x-nbhd-black-cat-tee-long-black": 1798644975.4328015,
+    "https://99store.mx/products/dv2440-002-fa24": 1798666697.0233443,
+    "https://www.headquarterstore.com/products/adidas-handball-spezial-kk4860": 1798666697.023378,
+    "https://barriowarrior.com/products/air-jordan-1-low-og-dia-de-muertos": 1798666698.3149931,
+    "https://barriowarrior.com/products/nike-tee-dog-wolf-white": 1798666698.3149936,
+    "https://barriowarrior.com/products/nike-air-max-plus-hyper-pink-black": 1798666698.3149939
   },
   "pausas": {
     "https://soul.com.mx/nuevo.html": 1798592148.105661,
