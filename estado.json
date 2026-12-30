@@ -43,21 +43,6 @@
     "https://soul.com.mx/calzado.html": {}
   },
   "descartados": {
-    "https://99store.mx/products/fz4630-100-sp24": 1798512861.346252,
-    "https://99store.mx/products/hq3552-799-ho24": 1798512861.3462539,
-    "https://99store.mx/products/if5173-ho24": 1798512861.3462567,
-    "https://lustmexico.com/products/m-nrg-nocta-shroud-cut-trk-jkt-black-refblack": 1798512861.4309154,
-    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798512861.430916,
-    "https://lustmexico.com/products/nike-blazy-black-black-blk": 1798512861.4309165,
-    "https://www.headquarterstore.com/products/adidas-zx-7300-arsenal-spzl-f-c-kk0761": 1798512861.4309492,
-    "https://www.headquarterstore.com/products/adidas-boston-ii-outdoor-spzl-kk0723": 1798512861.4309494,
-    "https://www.headquarterstore.com/products/adidas-baxenden-spzl-hood-jacket-ku7673": 1798512861.43095,
-    "https://barriowarrior.com/products/nike-tee-white-v-day": 1798512863.0496852,
-    "https://barriowarrior.com/products/jordan-x-nbhd-black-cat-t-shirt": 1798512863.049686,
-    "https://barriowarrior.com/products/nike-acg-izy-black-limestone": 1798512863.0496862,
-    "https://barriowarrior.com/products/air-jordan-6-oreo": 1798512863.0496864,
-    "https://barriowarrior.com/products/jordan-jacket-realtree-grey-citron": 1798512863.0496867,
-    "https://barriowarrior.com/products/nike-dunk-low-dusty-cactus": 1798512863.0496871,
     "https://99store.mx/products/dv0829-101-sp24": 1798541134.1454139,
     "https://99store.mx/products/fj9259-001-fa24": 1798541134.145415,
     "https://99store.mx/products/io8747-010-fa26": 1798541134.145416,
@@ -103,7 +88,14 @@
     "https://barriowarrior.com/products/nike-tech-x-lil-yachty-short": 1798590348.1056547,
     "https://barriowarrior.com/products/air-jordan-4-bred": 1798590348.1056547,
     "https://barriowarrior.com/products/air-jordan-3-fireside-w": 1798590348.105655,
-    "https://barriowarrior.com/products/nike-sb-blazer-mid-black": 1798590348.1056552
+    "https://barriowarrior.com/products/nike-sb-blazer-mid-black": 1798590348.1056552,
+    "https://99store.mx/products/hq3552-799-ho24": 1798614556.3200357,
+    "https://99store.mx/products/if5173-ho24": 1798614556.3200374,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798614556.320075,
+    "https://lustmexico.com/products/nike-blazy-black-black-blk": 1798614556.3200755,
+    "https://www.headquarterstore.com/products/adidas-baxenden-spzl-hood-jacket-ku7673": 1798614556.3200872,
+    "https://barriowarrior.com/products/jordan-jacket-realtree-grey-citron": 1798614556.320096,
+    "https://barriowarrior.com/products/nike-tee-white-v-day": 1798614556.3200963
   },
   "pausas": {
     "https://soul.com.mx/nuevo.html": 1798592148.105661,
