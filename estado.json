@@ -43,10 +43,6 @@
     "https://soul.com.mx/calzado.html": {}
   },
   "descartados": {
-    "https://99store.mx/products/if5173-ho24": 1798710522.2519855,
-    "https://99store.mx/products/hq3552-799-ho24": 1798710522.251987,
-    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798710522.2520158,
-    "https://barriowarrior.com/products/nike-tee-white-v-day": 1798710522.2520313,
     "https://99store.mx/products/io8747-010-fa26": 1798739435.4311874,
     "https://99store.mx/products/id4278": 1798739435.4311893,
     "https://99store.mx/products/hm8497-010-ho24": 1798739435.4311898,
@@ -93,7 +89,11 @@
     "https://barriowarrior.com/products/nike-tech-x-lil-yachty-short": 1798775943.0522833,
     "https://barriowarrior.com/products/air-jordan-3-fireside-w": 1798775943.0522838,
     "https://barriowarrior.com/products/nike-sb-blazer-mid-black": 1798775943.052284,
-    "https://barriowarrior.com/products/air-jordan-4-bred": 1798775943.0522842
+    "https://barriowarrior.com/products/air-jordan-4-bred": 1798775943.0522842,
+    "https://99store.mx/products/if5173-ho24": 1798807081.7786736,
+    "https://99store.mx/products/hq3552-799-ho24": 1798807081.7786753,
+    "https://lustmexico.com/products/nike-air-max-joga-bonito-prm-multi-color-black-safety-orange": 1798807081.778704,
+    "https://barriowarrior.com/products/nike-tee-white-v-day": 1798807081.778721
   },
   "pausas": {
     "https://soul.com.mx/nuevo.html": 1798592148.105661,
