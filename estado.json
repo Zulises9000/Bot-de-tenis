@@ -43,11 +43,6 @@
     "https://soul.com.mx/calzado.html": {}
   },
   "descartados": {
-    "https://99store.mx/products/im2523-001-fa26": 1798759589.1111138,
-    "https://99store.mx/products/dv2440-002-fa24": 1798759589.1111155,
-    "https://www.headquarterstore.com/products/cdg-black-nike-t-shirt-1q-t102-052": 1798759589.1111672,
-    "https://barriowarrior.com/products/nike-tee-dog-wolf-white": 1798759589.1111739,
-    "https://barriowarrior.com/products/nike-air-max-plus-hyper-pink-black": 1798759589.111174,
     "https://99store.mx/products/hq6020-301": 1798775943.052223,
     "https://99store.mx/products/hp6487-adifom-sltn": 1798775943.0522244,
     "https://99store.mx/products/cg6632-falcon": 1798775943.0522249,
@@ -95,7 +90,10 @@
     "https://barriowarrior.com/products/nike-tee-max90-black": 1798836528.415589,
     "https://barriowarrior.com/products/jordan-air-ship-realtree-camo": 1798836528.4155893,
     "https://barriowarrior.com/products/air-jordan-4-toro-bravo-nb": 1798836528.4155896,
-    "https://barriowarrior.com/products/jordan-x-nbhd-black-cat-tee-long-black": 1798836528.4155898
+    "https://barriowarrior.com/products/jordan-x-nbhd-black-cat-tee-long-black": 1798836528.4155898,
+    "https://99store.mx/products/dv2440-002-fa24": 1798854948.9737818,
+    "https://99store.mx/products/im2523-001-fa26": 1798854948.9737833,
+    "https://barriowarrior.com/products/nike-tee-dog-wolf-white": 1798854948.9738338
   },
   "pausas": {
     "https://soul.com.mx/nuevo.html": 1798592148.105661,
